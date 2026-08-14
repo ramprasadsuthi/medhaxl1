@@ -1,0 +1,6 @@
+{
+  "name": "Medha XL - IT Training & LMS Platform",
+  "description": "Premier IT training & LMS platform offering industry-aligned courses in Java Full Stack, Python with AI, QA Automation (Selenium & Playwright), Power BI, AI Tools, student internships, and corporate & college training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
